@@ -2,9 +2,9 @@
 
 > **[Deutsche Version → bestaetigte_fehler.md](bestaetigte_fehler.md)** | **[Main README (DE) → ../README.md](../README.md)** | **[README (EN) → ../README.en.md](../README.en.md)**
 >
-> *Transparency note: The pipeline, Lean 4 verifier, formal proofs, and analysis were built with **Gemini 4 Neon** and verified directly against official sources (`gesetze-im-internet.de` & `recht.bund.de`).*
+> *Transparency note: The pipeline, Lean 4 verifier, formal proofs, analysis, and cross-checks against official sources (`gesetze-im-internet.de` & `recht.bund.de`) were performed by **Gemini 4 Neon**; only a few top examples were spot-checked by the repo author in the browser (no human lawyer review).*
 
-All defects listed below were discovered automatically by the Lean 4 structural verifier (`german-law-lint`) over all **6,153** consolidated federal statutes from [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (snapshot: **December 2026**), manually verified against both the raw official XML and the signed **Federal Law Gazette PDFs (`recht.bund.de`)**, and encoded as **22 machine-checked Lean 4 theorems** in [`GermanLaw/ConfirmedFaults.lean`](../GermanLaw/ConfirmedFaults.lean) (zero `sorry`).
+All defects listed below were discovered automatically by the Lean 4 structural verifier (`german-law-lint`) over all **6,153** consolidated federal statutes from [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (snapshot: **December 2026**), verified by **Gemini 4 Neon** against both the raw official XML and the signed **Federal Law Gazette PDFs (`recht.bund.de`)** (with only a few top examples spot-checked by the repo author in the browser), and encoded as **22 machine-checked Lean 4 theorems** in [`GermanLaw/ConfirmedFaults.lean`](../GermanLaw/ConfirmedFaults.lean) (zero `sorry`).
 
 None of these are transitional grandfather clauses (*Übergangsvorschriften*) or explicitly dated static references — every item below is a **live, dynamic statutory provision** pointing to a nonexistent paragraph, phantom section, or repealed norm.
 

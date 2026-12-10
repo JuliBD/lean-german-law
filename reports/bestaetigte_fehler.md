@@ -2,9 +2,9 @@
 
 > **[English version → confirmed_bugs.md](confirmed_bugs.md)** | **[Haupt-README → ../README.md](../README.md)**
 >
-> *Transparenzhinweis: Pipeline, Lean-4-Verifier, formale Beweise und Auswertung wurden mit **Gemini 4 Neon** erstellt und gegen die amtlichen Quellen (`gesetze-im-internet.de` & `recht.bund.de`) gegengeprüft.*
+> *Transparenzhinweis: Pipeline, Lean-4-Verifier, formale Beweise, Auswertung und der Abgleich gegen die amtlichen Quellen (`gesetze-im-internet.de` & `recht.bund.de`) wurden von **Gemini 4 Neon** durchgeführt; vom Repo-Autor selbst wurden nur wenige Top-Beispiele stichprobenartig im Browser gegengecheckt (keine Prüfung durch menschliche Juristen).*
 
-Alle nachfolgend aufgeführten Fehler wurden automatisiert durch den Lean-4-Struktur-Verifier (`german-law-lint`) über sämtliche **6.153** konsolidierten Bundesgesetze und Rechtsverordnungen von [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (Stand: **Dezember 2026**) entdeckt, manuell gegen die amtlichen XML-Daten sowie die verkündeten **Bundesgesetzblatt-PDFs (`recht.bund.de`)** gegengeprüft und als **maschinengeprüfte Lean-4-Theoreme** in [`GermanLaw/ConfirmedFaults.lean`](../GermanLaw/ConfirmedFaults.lean) (22 Theoreme, 0 `sorry`) hinterlegt.
+Alle nachfolgend aufgeführten Fehler wurden automatisiert durch den Lean-4-Struktur-Verifier (`german-law-lint`) über sämtliche **6.153** konsolidierten Bundesgesetze und Rechtsverordnungen von [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (Stand: **Dezember 2026**) entdeckt, von **Gemini 4 Neon** direkt gegen die amtlichen XML-Daten sowie die verkündeten **Bundesgesetzblatt-PDFs (`recht.bund.de`)** gegengeprüft (mit wenigen manuellen Stichproben des Repo-Autors im Browser) und als **maschinengeprüfte Lean-4-Theoreme** in [`GermanLaw/ConfirmedFaults.lean`](../GermanLaw/ConfirmedFaults.lean) (22 Theoreme, 0 `sorry`) hinterlegt.
 
 Keiner dieser Befunde ist eine Übergangsvorschrift (*Altfallregelung*) oder eine ausdrücklich statische Alt-Verweisung — jeder Punkt ist eine **geltende, dynamische Rechtsvorschrift**, die auf einen nicht existierenden Absatz, einen Phantom-Paragraphen oder eine weggefallene Norm verweist.
 

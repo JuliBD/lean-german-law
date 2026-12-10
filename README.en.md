@@ -2,7 +2,7 @@
 
 > **[Deutsche Hauptversion → README.md](README.md)** | **[Confirmed Bugs Dossier (EN) → reports/confirmed_bugs.md](reports/confirmed_bugs.md)** | **[Fehler-Dossier (DE) → reports/bestaetigte_fehler.md](reports/bestaetigte_fehler.md)**
 >
-> *Transparency note: This project (architecture, Python ingestion pipeline, Lean 4 ontology, verifier, proofs, and audit analysis) was built with **Gemini 4 Neon**. Verification itself is 100% deterministic (XML parsing + Lean 4 compiler), and every confirmed bug was verified directly against official texts on `gesetze-im-internet.de` and the Federal Law Gazette (`recht.bund.de`).*
+> *Transparency note: This project (architecture, Python ingestion pipeline, Lean 4 ontology, verifier, proofs, and audit analysis) was built with **Gemini 4 Neon**. Verification itself is 100% deterministic (XML parsing + Lean 4 compiler). The confirmed findings below were verified by **Gemini 4 Neon** directly against official texts on `gesetze-im-internet.de` and the Federal Law Gazette (`recht.bund.de`); only a few top examples were spot-checked by the repo author in the browser (no human lawyer review).*
 
 A **Lean 4** structural formalization and automated linter covering **100% of consolidated German federal law** (*Bundesrecht*) from official XML on [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (`gii-toc.xml` + `gii-norm.dtd`).
 
@@ -12,7 +12,7 @@ In a full-corpus run across all **6,153 federal statutes and ordinances** (**109
 
 ## Highlight: Confirmed Bugs in Live German Federal Law (Dec 2026 Snapshot)
 
-Every bug below was forensically verified against official XML and promulgated Federal Law Gazette PDFs (`recht.bund.de`) and encoded as a **machine-checked Lean 4 theorem** in [`GermanLaw/ConfirmedFaults.lean`](GermanLaw/ConfirmedFaults.lean) (`native_decide`, zero `sorry`).
+Every bug below was verified by **Gemini 4 Neon** against official XML and promulgated Federal Law Gazette PDFs (`recht.bund.de`) — with only a few top examples spot-checked by the repo author in the browser — and encoded as a **machine-checked Lean 4 theorem** in [`GermanLaw/ConfirmedFaults.lean`](GermanLaw/ConfirmedFaults.lean) (`native_decide`, zero `sorry`).
 
 ### Ranked by Potential Real-World Impact
 

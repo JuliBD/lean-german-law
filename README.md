@@ -2,7 +2,7 @@
 
 > **[English version → README.en.md](README.en.md)** | **[Detailliertes Fehler-Dossier (DE) → reports/bestaetigte_fehler.md](reports/bestaetigte_fehler.md)** | **[Confirmed Bugs Dossier (EN) → reports/confirmed_bugs.md](reports/confirmed_bugs.md)**
 >
-> *Transparenzhinweis: Dieses Projekt (Architektur, Python-Pipeline, Lean-4-Ontologie, Verifier, Beweise und Audit-Auswertung) wurde mit **Gemini 4 Neon** erstellt. Die eigentliche Prüfung des Bundesrechts erfolgt vollständig deterministisch durch XML-Parsing und den Lean-4-Compiler; alle bestätigten Funde wurden direkt gegen die amtlichen Texte auf `gesetze-im-internet.de` und im Bundesgesetzblatt (`recht.bund.de`) verifiziert.*
+> *Transparenzhinweis: Dieses Projekt (Architektur, Python-Pipeline, Lean-4-Ontologie, Verifier, Beweise und Audit-Auswertung) wurde mit **Gemini 4 Neon** erstellt. Die eigentliche Prüfung des Bundesrechts erfolgt vollständig deterministisch durch XML-Parsing und den Lean-4-Compiler. Die hier aufgeführten bestätigten Funde wurden von **Gemini 4 Neon** direkt gegen die amtlichen Texte auf `gesetze-im-internet.de` und im Bundesgesetzblatt (`recht.bund.de`) verifiziert; vom Repo-Autor selbst wurden nur wenige Top-Beispiele stichprobenartig im Browser gegengecheckt (keine Prüfung durch menschliche Juristen).*
 
 Eine **Lean-4-Formalisierung und automatisierte Strukturprüfung** des gesamten konsolidierten deutschen Bundesrechts auf Basis der amtlichen XML-Daten von [`gesetze-im-internet.de`](https://www.gesetze-im-internet.de/) (`gii-toc.xml` + `gii-norm.dtd`).
 
@@ -12,7 +12,7 @@ In einem vollständigen Durchlauf über alle **6.153 Bundesgesetze und Rechtsver
 
 ## Highlight: Bestätigte Fehler im geltenden Bundesrecht (Stand: Dezember 2026)
 
-Alle nachfolgenden Fehler wurden direkt gegen den amtlichen Volltext auf `gesetze-im-internet.de` sowie die verkündeten **Bundesgesetzblatt-PDFs (`recht.bund.de`)** gegengeprüft und in [`GermanLaw/ConfirmedFaults.lean`](GermanLaw/ConfirmedFaults.lean) als **maschinenprüfbare Lean-4-Theoreme** (`native_decide`, 0 `sorry`) hinterlegt.
+Alle nachfolgenden Fehler wurden von **Gemini 4 Neon** direkt gegen den amtlichen Volltext auf `gesetze-im-internet.de` sowie die verkündeten **Bundesgesetzblatt-PDFs (`recht.bund.de`)** gegengeprüft (mit wenigen manuellen Stichproben des Repo-Autors im Browser) und in [`GermanLaw/ConfirmedFaults.lean`](GermanLaw/ConfirmedFaults.lean) als **maschinenprüfbare Lean-4-Theoreme** (`native_decide`, 0 `sorry`) hinterlegt.
 
 ### Übersicht nach potenzieller praktischer Auswirkung (Impact-Ranking)
 
