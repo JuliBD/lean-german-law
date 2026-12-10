@@ -1,0 +1,14 @@
+# Lean / Lake build artifacts
+.lake/
+lake-packages/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Raw & intermediate downloaded corpus data (reproducible via pipeline)
+data/raw/
+data/parsed/

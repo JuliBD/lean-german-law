@@ -1,0 +1,10 @@
+name = "german_law"
+version = "0.1.0"
+defaultTargets = ["GermanLaw", "german-law-lint"]
+
+[[lean_lib]]
+name = "GermanLaw"
+
+[[lean_exe]]
+name = "german-law-lint"
+root = "Main"
